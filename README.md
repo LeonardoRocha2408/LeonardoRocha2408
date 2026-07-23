@@ -1,5 +1,5 @@
 ## Hello! I`m Leonardo!
-` I am developer with focused in C#/.NET | 
+` I am developer focused in C#/.NET | 
 Building APIs REST and dive deeper into ASP.NET Core and Entity Framework ` 
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardooliveira2408)
